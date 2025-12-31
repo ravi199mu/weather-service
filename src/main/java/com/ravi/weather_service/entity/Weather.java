@@ -6,9 +6,11 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
+import java.io.Serializable;
+
 @Entity
 @Table(name = "weather")
-public class Weather {
+public class Weather implements Serializable {
 
     @Id
     @GeneratedValue

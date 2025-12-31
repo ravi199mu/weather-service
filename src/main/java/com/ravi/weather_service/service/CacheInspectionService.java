@@ -15,7 +15,7 @@ public class CacheInspectionService {
 
     public void printCacheContent(String cacheName){
         Cache cache = cacheManager.getCache(cacheName);
-        if(cache!=null){
+        if(cache != null){
             System.out.println(Objects.requireNonNull(cache.getNativeCache()).toString());
         }else{
             System.out.println("No such cache");

@@ -37,4 +37,9 @@ public class WeatherController {
         weatherService.deleteWeather(city);
         return ResponseEntity.noContent().build();
     }
+
+    @GetMapping("/cacheData")
+    public void getCacheDate() {
+        cacheInspectionService.printCacheContent("weather");
+    }
 }
